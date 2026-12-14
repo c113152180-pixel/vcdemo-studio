@@ -1,0 +1,18 @@
+[package]
+name = "vcdemo-studio"
+version = "1.0.0"
+description = "VCDEMO Studio — 數位影像處理實驗平台"
+authors = ["張峻銘"]
+edition = "2021"
+
+[lib]
+name = "vcdemo_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
